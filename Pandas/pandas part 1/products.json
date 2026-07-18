@@ -1,0 +1,292 @@
+[
+  {
+    "product_id": 101,
+    "name": "Product-A",
+    "category": "Toys",
+    "pricing": {
+      "unit_price": 432.35,
+      "currency": "USD",
+      "discount_pct": 0
+    },
+    "tags": [
+      "limited",
+      "imported"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 102,
+    "name": "Product-B",
+    "category": "Home",
+    "pricing": {
+      "unit_price": 261.95,
+      "currency": "USD",
+      "discount_pct": 0
+    },
+    "tags": [
+      "imported"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 103,
+    "name": "Product-C",
+    "category": "Books",
+    "pricing": {
+      "unit_price": 242.2,
+      "currency": "USD",
+      "discount_pct": 15
+    },
+    "tags": [
+      "sale"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 104,
+    "name": "Product-D",
+    "category": "Clothing",
+    "pricing": {
+      "unit_price": 17.69,
+      "currency": "USD",
+      "discount_pct": 0
+    },
+    "tags": [
+      "bestseller"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 105,
+    "name": "Product-E",
+    "category": "Toys",
+    "pricing": {
+      "unit_price": 173.92,
+      "currency": "USD",
+      "discount_pct": 15
+    },
+    "tags": [
+      "eco"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 106,
+    "name": "Product-F",
+    "category": "Books",
+    "pricing": {
+      "unit_price": 193.2,
+      "currency": "USD",
+      "discount_pct": 15
+    },
+    "tags": [
+      "imported"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 107,
+    "name": "Product-G",
+    "category": "Electronics",
+    "pricing": {
+      "unit_price": 202.42,
+      "currency": "USD",
+      "discount_pct": 10
+    },
+    "tags": [
+      "limited",
+      "imported"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 108,
+    "name": "Product-H",
+    "category": "Electronics",
+    "pricing": {
+      "unit_price": 292.19,
+      "currency": "USD",
+      "discount_pct": 10
+    },
+    "tags": [
+      "sale",
+      "imported"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 109,
+    "name": "Product-I",
+    "category": "Electronics",
+    "pricing": {
+      "unit_price": 269.13,
+      "currency": "USD",
+      "discount_pct": 15
+    },
+    "tags": [
+      "eco"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 110,
+    "name": "Product-J",
+    "category": "Electronics",
+    "pricing": {
+      "unit_price": 305.91,
+      "currency": "USD",
+      "discount_pct": 10
+    },
+    "tags": [
+      "sale"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 111,
+    "name": "Product-K",
+    "category": "Clothing",
+    "pricing": {
+      "unit_price": 383.62,
+      "currency": "USD",
+      "discount_pct": 15
+    },
+    "tags": [
+      "imported"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 112,
+    "name": "Product-L",
+    "category": "Toys",
+    "pricing": {
+      "unit_price": 407.43,
+      "currency": "USD",
+      "discount_pct": 5
+    },
+    "tags": [
+      "sale"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 113,
+    "name": "Product-M",
+    "category": "Home",
+    "pricing": {
+      "unit_price": 360.47,
+      "currency": "USD",
+      "discount_pct": 10
+    },
+    "tags": [
+      "bestseller"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 114,
+    "name": "Product-N",
+    "category": "Clothing",
+    "pricing": {
+      "unit_price": 477.98,
+      "currency": "USD",
+      "discount_pct": 5
+    },
+    "tags": [
+      "imported",
+      "bestseller"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 115,
+    "name": "Product-O",
+    "category": "Clothing",
+    "pricing": {
+      "unit_price": 14.03,
+      "currency": "USD",
+      "discount_pct": 20
+    },
+    "tags": [
+      "eco",
+      "sale",
+      "imported"
+    ],
+    "in_stock": false
+  },
+  {
+    "product_id": 116,
+    "name": "Product-P",
+    "category": "Home",
+    "pricing": {
+      "unit_price": 101.91,
+      "currency": "USD",
+      "discount_pct": 15
+    },
+    "tags": [
+      "bestseller",
+      "sale"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 117,
+    "name": "Product-Q",
+    "category": "Home",
+    "pricing": {
+      "unit_price": 8.74,
+      "currency": "USD",
+      "discount_pct": 5
+    },
+    "tags": [
+      "imported",
+      "limited",
+      "bestseller"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 118,
+    "name": "Product-R",
+    "category": "Electronics",
+    "pricing": {
+      "unit_price": 325.5,
+      "currency": "USD",
+      "discount_pct": 20
+    },
+    "tags": [
+      "new"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 119,
+    "name": "Product-S",
+    "category": "Clothing",
+    "pricing": {
+      "unit_price": 449.53,
+      "currency": "USD",
+      "discount_pct": 0
+    },
+    "tags": [
+      "bestseller",
+      "eco"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": 120,
+    "name": "Product-T",
+    "category": "Books",
+    "pricing": {
+      "unit_price": 125.52,
+      "currency": "USD",
+      "discount_pct": 5
+    },
+    "tags": [
+      "bestseller"
+    ],
+    "in_stock": false
+  }
+]
